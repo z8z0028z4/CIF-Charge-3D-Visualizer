@@ -1,0 +1,3 @@
+@echo off
+echo Starting PACMAN Charge Visualizer...
+start index.html
