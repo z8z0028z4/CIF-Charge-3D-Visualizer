@@ -31,6 +31,20 @@ You can deploy this repository instantly via **GitHub Pages** (simply enable Git
 * `index.html` - The standalone HTML application containing all frontend code and bundled preloaded test crystal structures (e.g. Cu-BTC, UiO-66, IRMOF-1).
 * `run.bat` - A Windows shortcut script to instantly open `index.html` in your default browser.
 * `README.md` - Documentation.
+* `test/` - A directory containing sample CIF files for testing.
+
+---
+
+## 🧪 Test Files / 測試檔案
+We have provided sample CIF files in the `test/` directory for testing the import functionality:
+* `Cu-BTC_111.cif`, `IRMOF-1.cif`, `UiO-66_111.cif`: Original structures without charge density.
+* `Cu-BTC_111_pacman.cif`, `IRMOF-1_pacman.cif`, `UiO-66_111_pacman.cif`: Structures containing PACMAN predicted atomic charges.
+* `bto-e+N12+N112+E212+E6.cif`: A neutral structure containing no atomic charge data (used to test the auto-disabled electron cloud feature).
+
+我們在 `test/` 目錄中提供了一些範例 CIF 檔案，方便您測試網頁的匯入功能：
+* `Cu-BTC_111.cif`、`IRMOF-1.cif`、`UiO-66_111.cif`：未含電荷資料的原始結構檔案。
+* `Cu-BTC_111_pacman.cif`、`IRMOF-1_pacman.cif`、`UiO-66_111_pacman.cif`：含有 PACMAN 預測局部電荷的結構檔案。
+* `bto-e+N12+N112+E212+E6.cif`：完全不含電荷資料的結構檔案（可用於測試自動關閉電子雲與圖例的功能）。
 
 ---
 
